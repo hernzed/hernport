@@ -1,0 +1,122 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: OldLace;
+    /* If you have a background image, ensure it is named correctly below */
+    background: url("haha background.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+header {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('ornate-interior.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 200px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.title-box {
+    background-color: rgba(0, 0, 0, 0.7);
+    color: White;
+    padding: 15px 35px;
+    text-align: center;
+    border-radius: 8px;
+    border: 2px solid DarkRed;
+}
+
+.navbar {
+    background-color: DarkRed; 
+    text-align: center;
+    padding: 12px 0;
+    position: sticky;
+    top: 0;
+}
+
+.navbar a {
+    color: White;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 20px;
+}
+
+.navbar a:hover {
+    color: PeachPuff;
+}
+
+.main-container {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.content-card {
+    background-color: White;
+    padding: 30px;
+    width: 100%;
+    max-width: 700px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px DimGrey;
+    text-align: center;
+}
+
+.profile-img {
+    width: 180px; 
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 20px auto;
+    border-radius: 50%; 
+    border: 5px solid DarkRed;
+}
+
+h2 {
+    color: DarkRed;
+    margin: 20px 0 10px 0;
+}
+
+.menu-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+.menu-table th {
+    background-color: PeachPuff; 
+    color: DarkRed;
+    border: 1px solid LightGrey;
+    padding: 12px;
+}
+
+.menu-table td {
+    border: 1px solid LightGrey;
+    padding: 10px;
+    text-align: left;
+}
+
+.hobby-list {
+    display: inline-block;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.goal-box {
+    background-color: FloralWhite;
+    border: 2px dashed DarkRed;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: DimGrey;
+    font-size: 14px;
+}
